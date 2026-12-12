@@ -1,4 +1,4 @@
-# Instagram_Extractor
+# Instagram_Knowledge_Extractor
 
 Turns years of saved Instagram reels into a searchable, reviewed Notion knowledge base, and keeps it up to date automatically.
 Built over about a week (5–12 Dec 2026) by the author working with Claude (Claude Code desktop app + Notion connector).
