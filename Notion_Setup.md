@@ -1,4 +1,4 @@
-# Notion setup
+# NOTION SETUP
 
 Build this once, by hand or by asking Claude (Notion connector) to run the statements below. Afterwards fill the placeholders in `procedures/` and `scheduled_tasks/` with your own IDs (Claude gets them with `notion-fetch` on the page/database).
 
